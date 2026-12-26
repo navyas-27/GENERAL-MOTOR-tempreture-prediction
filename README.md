@@ -25,7 +25,6 @@ The objective is to develop a machine learning-based soft sensor that estimates 
 ## Dataset
 
 The dataset contains 194,993 recorded samples across 11 motor operating profiles.
-**DATASET SOURCE:** "C:\Users\HP\OneDrive\Attachments\motor pro\gen_electric_dataset.csv"
 
 ### Input Features
 
